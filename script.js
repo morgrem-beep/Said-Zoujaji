@@ -3,11 +3,11 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 // 2. Hero Typewriter Role Cycler
 const roles = [
-  "Cybersecurity & IT Defense",
-  "Per Scholas IT Healthcare Trainee",
-  "CompTIA+ Certification Candidate",
-  "Network & Endpoint Troubleshooting",
-  "Multilingual Support (4 Languages)"
+  "AI-Enabled Healthcare IT (Per Scholas)",
+  "CompTIA A+ Prep -> Cybersecurity Next",
+  "Custom Gaming PC Builds & Diagnostics",
+  "Public Records Data & Lead Automation",
+  "Multilingual Technical Support (4 Languages)"
 ];
 
 const typewriterEl = document.getElementById("typewriter");
@@ -25,10 +25,10 @@ function typeEffect() {
     charIndex++;
   }
 
-  let delay = isDeleting ? 38 : 75;
+  let delay = isDeleting ? 35 : 70;
 
   if (!isDeleting && charIndex === current.length) {
-    delay = 1800;
+    delay = 1900;
     isDeleting = true;
   } else if (isDeleting && charIndex === 0) {
     isDeleting = false;
@@ -60,36 +60,46 @@ filterButtons.forEach((btn) => {
   });
 });
 
-// 4. Interactive Project Lab Modal
+// 4. Interactive Project Details Modal
 const projectData = {
-  firewall: {
-    tag: "Networking & Defense Lab",
-    title: "Virtual Network & Firewall Segmentation",
-    desc: "Simulated an enterprise network environment to practice traffic segmentation, ACL enforcement, and packet inspection.",
+  leads: {
+    tag: "Data Gathering & Automation",
+    title: "County Public Records B2B Lead Pipeline",
+    desc: "Built an end-to-end data collection and outreach workflow using public municipal and county records.",
     bullets: [
-      "Configured VLANs and subnet masks to separate internal workstations from guest/DMZ zones.",
-      "Implemented stateful firewall rules blocking unauthorized inbound ports.",
-      "Captured and inspected ICMP, TCP, and DNS traffic to validate rule behavior."
+      "Submitted formal public records (OPRA) requests to county and municipal offices for commercial building permit logs and site plan approvals.",
+      "Extracted, cleaned, and organized raw permit records into structured tracking tables in Google Sheets.",
+      "Connected the cleaned dataset to automated cold-email outreach campaigns using GMass."
+    ]
+  },
+  pcbuild: {
+    tag: "Custom Hardware Build",
+    title: "Custom Gaming PC Assembly & Optimization",
+    desc: "Planned, built, and configured a custom gaming PC from individual components.",
+    bullets: [
+      "Verified hardware compatibility across CPU, motherboard, RAM, GPU, storage, and power supply.",
+      "Completed full physical assembly, thermal paste application, airflow routing, and clean cable management.",
+      "Configured UEFI/BIOS settings, installed OS and drivers, and validated system stability under load."
     ]
   },
   hardware: {
     tag: "IT Support & Diagnostics",
-    title: "Precision Hardware & Endpoint Maintenance Guide",
-    desc: "Created a structured reference covering technician screwdrivers, bit standards, and safe hardware disassembly workflows.",
+    title: "Precision Hardware & Endpoint Servicing Guide",
+    desc: "Documented technician driver kits, screw standards, and safe hardware disassembly practices.",
     bullets: [
-      "Cataloged 15 essential precision bit profiles including Phillips, Torx, Security Torx, JIS, Pentalobe, and Tri-point.",
-      "Mapped specific fasteners to laptops, mobile devices, and desktop chassis components.",
-      "Established ESD safety and fastener organization standards for repeatable field repairs."
+      "Cataloged 15 precision bit types including Phillips, Torx, Security Torx, JIS, Pentalobe, Tri-wing, and Tri-point.",
+      "Mapped specific fasteners to laptops, mobile devices, and desktop chassis repairs.",
+      "Standardized ESD precautions and screw-mapping steps for repeatable endpoint maintenance."
     ]
   },
   portfolio: {
     tag: "Frontend & Version Control",
-    title: "GitHub Pages Interactive Cyber Portfolio",
-    desc: "Engineered a zero-dependency portfolio hosted via GitHub Pages to showcase IT training and labs.",
+    title: "GitHub Pages Interactive IT Portfolio",
+    desc: "Designed and deployed a three-file web application hosted on GitHub Pages.",
     bullets: [
-      "Structured semantic HTML5 with modular CSS glassmorphism and responsive grids.",
-      "Built an interactive HTML5 Canvas particle network that reacts to cursor proximity.",
-      "Integrated a quick-outreach message builder linked directly to LinkedIn."
+      "Separated structure (index.html), visual styling (style.css), and interactivity (script.js).",
+      "Implemented category filtering, modal inspection dialogs, and a dynamic message builder.",
+      "Built an HTML5 Canvas particle network that reacts to cursor movement."
     ]
   }
 };
@@ -126,11 +136,11 @@ modal.addEventListener("click", (e) => {
   }
 });
 
-// 5. LinkedIn Outreach Message Builder
+// 5. Outreach Message Builder
 const outreachTemplates = {
-  role: "Hi Saïd, I came across your IT & Cybersecurity portfolio and would love to connect regarding IT support or cybersecurity opportunities.",
-  network: "Hi Saïd, I saw your work with Per Scholas and CompTIA+ prep—would be glad to connect and grow our IT & cybersecurity network.",
-  project: "Hi Saïd, I enjoyed checking out your GitHub portfolio and networking labs. Let's connect on LinkedIn to share ideas!"
+  role: "Hi Saïd, I came across your IT portfolio and would love to connect regarding IT support or technical opportunities.",
+  network: "Hi Saïd, I saw your work with Per Scholas and CompTIA A+ prep—would be glad to connect and grow our IT network.",
+  project: "Hi Saïd, I enjoyed checking out your PC build and county data lead-generation project. Let's connect on LinkedIn!"
 };
 
 const outreachBox = document.getElementById("outreach-text");
@@ -152,7 +162,7 @@ topicBtns.forEach((btn) => {
 copyBtn.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(outreachBox.value);
-    copyFeedback.textContent = "Copied! Paste this note when you connect on LinkedIn.";
+    copyFeedback.textContent = "Copied! Click the LinkedIn button above to paste and send.";
   } catch {
     outreachBox.select();
     document.execCommand("copy");
@@ -205,7 +215,6 @@ function draw() {
     ctx.fillStyle = "rgba(56, 189, 248, 0.7)";
     ctx.fill();
 
-    // Connect nearby nodes
     for (let j = i + 1; j < nodes.length; j++) {
       const b = nodes[j];
       const dist = Math.hypot(a.x - b.x, a.y - b.y);
@@ -219,7 +228,6 @@ function draw() {
       }
     }
 
-    // Connect nodes to user's cursor
     if (mouse.x !== null && mouse.y !== null) {
       const mDist = Math.hypot(a.x - mouse.x, a.y - mouse.y);
       if (mDist < 160) {
