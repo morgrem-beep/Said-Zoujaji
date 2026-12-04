@@ -7,7 +7,7 @@
   <style>
     :root {
       --bg-base: #060913;
-      --glass-bg: rgba(14, 21, 38, 0.8);
+      --glass-bg: rgba(14, 21, 38, 0.82);
       --glass-border: rgba(56, 189, 248, 0.25);
       --glass-border-hover: rgba(56, 189, 248, 0.58);
       --text-main: #f8fafc;
@@ -37,7 +37,7 @@
       overflow-x: hidden;
     }
 
-    /* Non-blocking Artsy Background */
+    /* Non-blocking Background Layers */
     .artsy-bg,
     .cyber-grid,
     #network-canvas {
@@ -64,7 +64,7 @@
       -webkit-mask-image: radial-gradient(ellipse at center, black 45%, transparent 90%);
     }
 
-    /* Interactive Foreground Layer */
+    /* Foreground Stacking */
     .navbar,
     .hero,
     .container,
@@ -82,7 +82,7 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(6, 9, 19, 0.88);
+      background: rgba(6, 9, 19, 0.9);
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
       border-bottom: 1px solid rgba(56, 189, 248, 0.18);
@@ -91,7 +91,7 @@
     .nav-inner {
       max-width: 1020px;
       margin: 0 auto;
-      padding: 0.95rem 1.35rem;
+      padding: 0.9rem 1.35rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -113,7 +113,7 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.35rem;
+      gap: 1.25rem;
       flex-wrap: wrap;
     }
 
@@ -132,7 +132,7 @@
     }
 
     .nav-links .nav-cta {
-      padding: 0.48rem 1.15rem;
+      padding: 0.45rem 1.1rem;
       border-radius: 7px;
       background: rgba(56, 189, 248, 0.16);
       border: 1px solid rgba(56, 189, 248, 0.45);
@@ -140,17 +140,38 @@
       font-weight: 600;
     }
 
-    .nav-links .nav-cta:hover {
-      background: rgba(56, 189, 248, 0.26);
+    .nav-links .nav-cta:hover,
+    .nav-links .nav-cta.active-nav {
+      background: rgba(56, 189, 248, 0.28);
       color: #fff;
     }
 
-    /* Hero */
+    /* Hero & Profile Photo */
     .hero {
       text-align: center;
-      padding: 4.75rem 1.35rem 3.25rem;
+      padding: 4.25rem 1.35rem 3.25rem;
       max-width: 840px;
       margin: 0 auto;
+    }
+
+    .avatar-ring {
+      width: 144px;
+      height: 144px;
+      margin: 0 auto 1.35rem;
+      padding: 4px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--cyan), var(--violet));
+      box-shadow: 0 0 32px rgba(56, 189, 248, 0.32);
+    }
+
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 50%;
+      display: block;
+      background-color: #0f172a;
     }
 
     .badge {
@@ -166,7 +187,7 @@
       color: var(--cyan);
       background: rgba(56, 189, 248, 0.1);
       border: 1px solid rgba(56, 189, 248, 0.32);
-      margin-bottom: 1.15rem;
+      margin-bottom: 1rem;
     }
 
     .pulse-dot {
@@ -178,25 +199,25 @@
     }
 
     .hero h1 {
-      font-size: clamp(2.4rem, 5vw, 3.45rem);
+      font-size: clamp(2.4rem, 5vw, 3.4rem);
       font-weight: 800;
       letter-spacing: -0.025em;
       background: linear-gradient(95deg, #ffffff 10%, #38bdf8 55%, #c084fc 95%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.65rem;
     }
 
     .hero-tagline {
-      font-size: 1.18rem;
+      font-size: 1.16rem;
       font-weight: 600;
       color: #e2e8f0;
-      margin-bottom: 0.9rem;
+      margin-bottom: 0.85rem;
     }
 
     .hero-sub {
       color: var(--text-muted);
-      font-size: 1.04rem;
+      font-size: 1.03rem;
       max-width: 670px;
       margin: 0 auto 2rem;
     }
@@ -248,7 +269,7 @@
       transform: translateY(-2px);
     }
 
-    /* Single Clean LinkedIn Button (Icon + Word Only) */
+    /* Single LinkedIn Link (Icon + Word Only) */
     .linkedin-btn {
       display: inline-flex;
       align-items: center;
@@ -314,7 +335,7 @@
     /* Highlights Row */
     .highlights-row {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(205px, 1fr));
       gap: 1rem;
       margin-top: 1.65rem;
     }
@@ -335,13 +356,15 @@
     .highlight-stat strong {
       display: block;
       color: #fff;
-      font-size: 1.06rem;
-      margin-bottom: 0.15rem;
+      font-size: 1.05rem;
+      margin-bottom: 0.2rem;
     }
 
     .highlight-stat span {
       color: var(--text-muted);
       font-size: 0.86rem;
+      line-height: 1.45;
+      display: block;
     }
 
     /* Skills Filter */
@@ -390,16 +413,16 @@
       box-shadow: 0 0 14px rgba(56, 189, 248, 0.18);
     }
 
-    /* Grids & Cards */
+    /* Balanced 2-Column Grids & Cards */
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
       gap: 1.25rem;
     }
 
     .card {
       background: rgba(6, 10, 20, 0.72);
-      padding: 1.5rem;
+      padding: 1.55rem;
       border-radius: 13px;
       border: 1px solid rgba(148, 163, 184, 0.18);
       display: flex;
@@ -415,26 +438,26 @@
     }
 
     .card h3 {
-      font-size: 1.1rem;
+      font-size: 1.12rem;
       color: #f1f5f9;
       margin-bottom: 0.55rem;
     }
 
     .card p {
       color: var(--text-muted);
-      font-size: 0.93rem;
+      font-size: 0.94rem;
       margin-bottom: 1.05rem;
     }
 
     .card-bullets {
-      padding-left: 1.1rem;
+      padding-left: 1.15rem;
       color: #cbd5e1;
-      font-size: 0.87rem;
-      margin-bottom: 1.1rem;
+      font-size: 0.88rem;
+      margin-bottom: 1.15rem;
     }
 
     .card-bullets li {
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.38rem;
     }
 
     .tags {
@@ -604,10 +627,10 @@
       padding-top: 0.35rem;
     }
 
-    .copy-status {
-      color: var(--emerald);
-      font-size: 0.92rem;
+    .status-banner {
+      font-size: 0.93rem;
       font-weight: 500;
+      color: var(--emerald);
     }
 
     /* Modal */
@@ -685,6 +708,9 @@
     }
 
     @media (max-width: 640px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
       .glass-panel {
         padding: 1.55rem;
       }
@@ -693,6 +719,9 @@
       }
       .contact-form {
         padding: 1.4rem;
+      }
+      .nav-links {
+        gap: 0.85rem;
       }
     }
   </style>
@@ -718,12 +747,20 @@
 
   <!-- Hero Section -->
   <header class="hero" id="top">
+    <div class="avatar-ring">
+      <img
+        src="profile.png"
+        alt="Saïd Zoujaji"
+        class="avatar-img"
+        onerror="this.parentElement.style.display='none'"
+      />
+    </div>
     <span class="badge"><span class="pulse-dot"></span> Open to IT Support &amp; Technical Roles</span>
     <h1>Saïd Zoujaji</h1>
     <p class="hero-tagline">IT Support &amp; Systems Specialist &bull; Per Scholas AI-Enabled Healthcare IT Trainee</p>
     <p class="hero-sub">
       Preparing for CompTIA A+ certification with a roadmap toward Cybersecurity—combining custom PC builds,
-      public-records data automation workflows, hardware diagnostics, and multilingual technical support.
+      public-records data automation workflows, hardware diagnostics, and technical support in four languages.
     </p>
     <div class="hero-actions">
       <a href="#projects" class="button primary">Explore My IT Projects</a>
@@ -740,7 +777,7 @@
         technical troubleshooting, and structured data workflows. Currently enrolled in the
         <strong>AI-Enabled Healthcare IT</strong> program at <strong>Per Scholas</strong> and preparing for
         <strong>CompTIA A+</strong> certification—with plans to specialize in <strong>Cybersecurity</strong> immediately
-        after—I enjoy turning complex technical problems into clean, repeatable systems.
+        after—I bring disciplined problem-solving and direct technical execution to every environment.
       </p>
       <div class="highlights-row">
         <div class="highlight-stat">
@@ -749,7 +786,7 @@
         </div>
         <div class="highlight-stat">
           <strong>CompTIA A+</strong>
-          <span>In Progress &rarr; Cyber Next</span>
+          <span>In Progress &rarr; Cybersecurity Next</span>
         </div>
         <div class="highlight-stat">
           <strong>Google IT &amp; Cisco</strong>
@@ -757,7 +794,7 @@
         </div>
         <div class="highlight-stat">
           <strong>4 Languages</strong>
-          <span>English, French &amp; Multilingual Ops</span>
+          <span>English, French, Arabic &amp; Moroccan Darija</span>
         </div>
       </div>
     </section>
@@ -773,7 +810,7 @@
           <button type="button" class="filter-btn" data-filter="ops">Support &amp; AI Tools</button>
         </div>
       </div>
-      <p id="filter-status" class="filter-status">Showing all 4 skill areas — click a category to isolate specific writing.</p>
+      <p id="filter-status" class="filter-status">Showing all 4 skill areas — select a category to filter.</p>
 
       <div class="grid" id="skills-grid">
         <div class="card skill-card" data-category="hardware">
@@ -822,7 +859,7 @@
             <ul class="card-bullets">
               <li>Remote tier-1/2 technical &amp; account resolution with clear documentation</li>
               <li>AI-enabled healthcare IT workflows and local LLM/Ollama architecture labs</li>
-              <li>Cross-functional team coordination and support across 4 languages</li>
+              <li>Fluency in English, French, Arabic, and Moroccan Darija for diverse end users</li>
             </ul>
           </div>
           <div class="tags"><span>Google IT Cert</span><span>AI Workflows</span><span>4 Languages</span></div>
@@ -830,7 +867,7 @@
       </div>
     </section>
 
-    <!-- Projects & Hands-On Work -->
+    <!-- Projects & Hands-On Work (Balanced 6-Card Grid) -->
     <section id="projects" class="glass-panel">
       <h2>IT Projects &amp; Hands-On Builds</h2>
       <div class="grid">
@@ -865,6 +902,17 @@
             <p>Documented IT technician toolkits and 15 precision fastener standards (Phillips, Torx, Security Torx, JIS, Pentalobe, Tri-point) for safe device disassembly.</p>
           </div>
           <button type="button" class="detail-btn" data-project="hardware">Inspect Project Details</button>
+        </div>
+
+        <div class="card project-card">
+          <div>
+            <div class="card-top">
+              <span class="tag-pill">Network Infrastructure</span>
+            </div>
+            <h3>Cisco Networking &amp; Protocol Labs</h3>
+            <p>Completed hands-on routing, switching, IPv4/IPv6 subnetting, and endpoint troubleshooting exercises through Cisco Networking Academy coursework.</p>
+          </div>
+          <button type="button" class="detail-btn" data-project="cisco">Inspect Project Details</button>
         </div>
 
         <div class="card project-card">
@@ -984,10 +1032,10 @@
         </div>
 
         <div class="form-actions">
-          <button type="submit" class="button primary">Send Email</button>
+          <button type="submit" id="submit-email-btn" class="button primary">Send Email</button>
           <button type="button" id="mailto-btn" class="button secondary">Open in Email App</button>
           <button type="button" id="copy-email-btn" class="button secondary">Copy Email Address</button>
-          <span id="copy-status" class="copy-status"></span>
+          <span id="form-status" class="status-banner" role="status"></span>
         </div>
       </form>
     </section>
@@ -999,7 +1047,7 @@
 
   <!-- Project Details Modal -->
   <div class="modal-backdrop" id="project-modal" aria-hidden="true">
-    <div class="modal-box">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
       <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
       <span class="badge" id="modal-tag">Project Details</span>
       <h3 id="modal-title">Project Title</h3>
@@ -1016,7 +1064,7 @@
         yearEl.textContent = new Date().getFullYear();
       }
 
-      // 2. Smooth Scroll for All In-Page Links (Works even if hash is already in URL)
+      // 2. Smooth Scroll for All In-Page Links
       document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
         anchor.addEventListener("click", (e) => {
           const targetId = anchor.getAttribute("href");
@@ -1030,16 +1078,36 @@
         });
       });
 
-      // 3. Working Skill Category Filter (Shows Only Selected Category Writing)
+      // 3. Active Navbar Scroll-Spy
+      const navLinks = document.querySelectorAll('.nav-links a[href^="#"]');
+      const sections = document.querySelectorAll("section[id]");
+      if ("IntersectionObserver" in window && sections.length) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                const id = `#${entry.target.id}`;
+                navLinks.forEach((link) => {
+                  link.classList.toggle("active-nav", link.getAttribute("href") === id);
+                });
+              }
+            });
+          },
+          { rootMargin: "-35% 0px -55% 0px" }
+        );
+        sections.forEach((sec) => observer.observe(sec));
+      }
+
+      // 4. Working Skill Category Filter
       const filterButtons = document.querySelectorAll(".filter-btn");
       const skillCards = document.querySelectorAll(".skill-card");
       const filterStatus = document.getElementById("filter-status");
 
       const categoryDescriptions = {
-        all: "Showing all 4 skill areas — click a category to isolate specific writing.",
+        all: "Showing all 4 skill areas — select a category to filter.",
         hardware: "Showing Hardware & OS: Custom gaming PC assembly, BIOS tuning, and precision endpoint repair.",
         network: "Showing Networking & Data: Cisco NetAcad protocols, Windows/Linux diagnostics, and public-records data pipelines.",
-        ops: "Showing Support & AI Tools: Tier-1/2 technical resolution, AI productivity workflows, and 4-language communication."
+        ops: "Showing Support & AI Tools: Tier-1/2 technical resolution, AI productivity workflows, and support in English, French, Arabic, and Moroccan Darija."
       };
 
       filterButtons.forEach((btn) => {
@@ -1048,7 +1116,6 @@
           btn.classList.add("active");
 
           const selected = btn.getAttribute("data-filter");
-
           skillCards.forEach((card) => {
             const category = card.getAttribute("data-category");
             const match = selected === "all" || category === selected;
@@ -1061,7 +1128,7 @@
         });
       });
 
-      // 4. Interactive Project Details Modal
+      // 5. Interactive Project Details Modal
       const projectData = {
         leads: {
           tag: "Data Gathering & Automation",
@@ -1093,10 +1160,20 @@
             "Standardized ESD precautions and screw-mapping steps for repeatable endpoint maintenance."
           ]
         },
+        cisco: {
+          tag: "Network Infrastructure",
+          title: "Cisco Networking & Protocol Labs",
+          desc: "Completed structured networking labs covering core enterprise connectivity and troubleshooting.",
+          bullets: [
+            "Configured IPv4/IPv6 addressing, subnet masks, and default gateways across multi-segment topologies.",
+            "Diagnosed DNS, DHCP, and connectivity bottlenecks using systematic OSI-layer troubleshooting.",
+            "Verified routing tables and basic access control rules."
+          ]
+        },
         localai: {
           tag: "Local AI & Systems Architecture",
           title: "Private Local AI & Persistent Memory Blueprint",
-          desc: "Architected a 100% locally hosted AI environment designed for privacy and persistent context.",
+          desc: "Architected a locally hosted AI environment designed for data privacy and persistent context.",
           bullets: [
             "Evaluated local model execution using Ollama alongside persistent memory frameworks (Letta).",
             "Mapped VRAM and hardware requirements across dedicated NVIDIA GPUs and unified-memory architectures.",
@@ -1109,7 +1186,7 @@
           desc: "Designed and deployed a responsive web application hosted on GitHub Pages.",
           bullets: [
             "Built semantic HTML5 sections, glassmorphism styling, and responsive grids.",
-            "Implemented category filtering, modal inspection dialogs, and an integrated email contact form.",
+            "Implemented category filtering, modal inspection dialogs, scroll-spy navigation, and an integrated email contact form.",
             "Added an HTML5 Canvas particle network that reacts to cursor movement."
           ]
         }
@@ -1117,11 +1194,13 @@
 
       const modal = document.getElementById("project-modal");
       const modalClose = document.getElementById("modal-close");
+      let lastTriggerBtn = null;
 
       function closeModal() {
         if (!modal) return;
         modal.classList.remove("open");
         modal.setAttribute("aria-hidden", "true");
+        if (lastTriggerBtn) lastTriggerBtn.focus();
       }
 
       document.querySelectorAll(".detail-btn").forEach((btn) => {
@@ -1129,6 +1208,7 @@
           const info = projectData[btn.getAttribute("data-project")];
           if (!info || !modal) return;
 
+          lastTriggerBtn = btn;
           document.getElementById("modal-tag").textContent = info.tag;
           document.getElementById("modal-title").textContent = info.title;
           document.getElementById("modal-desc").textContent = info.desc;
@@ -1138,6 +1218,7 @@
 
           modal.classList.add("open");
           modal.setAttribute("aria-hidden", "false");
+          modalClose.focus();
         });
       });
 
@@ -1153,7 +1234,41 @@
         });
       }
 
-      // 5. "Open in Email App" & "Copy Email Address" Buttons -> morgrem@gmail.com
+      // 6. Inline AJAX Contact Form + Fallback Email Buttons -> morgrem@gmail.com
+      const contactForm = document.getElementById("contact-form");
+      const formStatus = document.getElementById("form-status");
+      const submitEmailBtn = document.getElementById("submit-email-btn");
+
+      if (contactForm && formStatus && submitEmailBtn) {
+        contactForm.addEventListener("submit", async (e) => {
+          e.preventDefault();
+          const originalLabel = submitEmailBtn.textContent;
+          submitEmailBtn.disabled = true;
+          submitEmailBtn.textContent = "Sending...";
+          formStatus.textContent = "";
+
+          try {
+            const response = await fetch("https://formsubmit.co/ajax/morgrem@gmail.com", {
+              method: "POST",
+              headers: { Accept: "application/json" },
+              body: new FormData(contactForm)
+            });
+
+            if (response.ok) {
+              formStatus.textContent = "Message sent to morgrem@gmail.com!";
+              contactForm.reset();
+            } else {
+              contactForm.submit();
+            }
+          } catch {
+            contactForm.submit();
+          } finally {
+            submitEmailBtn.disabled = false;
+            submitEmailBtn.textContent = originalLabel;
+          }
+        });
+      }
+
       const mailtoBtn = document.getElementById("mailto-btn");
       if (mailtoBtn) {
         mailtoBtn.addEventListener("click", () => {
@@ -1167,22 +1282,21 @@
       }
 
       const copyEmailBtn = document.getElementById("copy-email-btn");
-      const copyStatus = document.getElementById("copy-status");
-      if (copyEmailBtn && copyStatus) {
+      if (copyEmailBtn && formStatus) {
         copyEmailBtn.addEventListener("click", async () => {
           try {
             await navigator.clipboard.writeText("morgrem@gmail.com");
-            copyStatus.textContent = "Copied morgrem@gmail.com!";
+            formStatus.textContent = "Copied morgrem@gmail.com!";
           } catch {
-            copyStatus.textContent = "Email: morgrem@gmail.com";
+            formStatus.textContent = "Email: morgrem@gmail.com";
           }
           setTimeout(() => {
-            copyStatus.textContent = "";
+            formStatus.textContent = "";
           }, 3500);
         });
       }
 
-      // 6. Cursor-Reactive Cyber Constellation Canvas
+      // 7. Cursor-Reactive Cyber Constellation Canvas
       const canvas = document.getElementById("network-canvas");
       if (canvas) {
         const ctx = canvas.getContext("2d");
