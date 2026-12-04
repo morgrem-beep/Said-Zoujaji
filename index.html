@@ -15,6 +15,7 @@
       --cyan: #38bdf8;
       --violet: #a855f7;
       --emerald: #10b981;
+      --amber: #f59e0b;
       --linkedin: #0a66c2;
     }
 
@@ -89,7 +90,7 @@
     }
 
     .nav-inner {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
       padding: 0.9rem 1.35rem;
       display: flex;
@@ -113,14 +114,14 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.25rem;
+      gap: 1.15rem;
       flex-wrap: wrap;
     }
 
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 500;
       cursor: pointer;
       transition: color 0.2s ease;
@@ -298,7 +299,7 @@
 
     /* Panels */
     .container {
-      max-width: 1020px;
+      max-width: 1040px;
       margin: 0 auto;
       padding: 0 1.35rem 3.75rem;
     }
@@ -367,7 +368,7 @@
       display: block;
     }
 
-    /* Skills Filter */
+    /* Filters */
     .section-header {
       display: flex;
       justify-content: space-between;
@@ -500,6 +501,256 @@
     .detail-btn:hover {
       background: rgba(56, 189, 248, 0.25);
       transform: translateY(-1px);
+    }
+
+    /* Permit Data Showcase / Live Case Study */
+    .case-intro {
+      color: var(--text-muted);
+      font-size: 0.96rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .kpi-card {
+      background: rgba(6, 10, 20, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.24);
+      border-radius: 12px;
+      padding: 1.15rem 1.25rem;
+    }
+
+    .kpi-value {
+      font-size: 1.6rem;
+      font-weight: 800;
+      background: linear-gradient(95deg, #f8fafc, var(--cyan));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      line-height: 1.2;
+      margin-bottom: 0.2rem;
+    }
+
+    .kpi-label {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: #e2e8f0;
+    }
+
+    .kpi-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 0.2rem;
+    }
+
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 1.65rem;
+    }
+
+    .chart-box {
+      background: rgba(6, 10, 20, 0.76);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 13px;
+      padding: 1.35rem;
+    }
+
+    .chart-box h3 {
+      font-size: 1rem;
+      color: #f1f5f9;
+      margin-bottom: 0.25rem;
+    }
+
+    .chart-caption {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-bottom: 1.1rem;
+    }
+
+    .bar-row {
+      margin-bottom: 0.9rem;
+    }
+
+    .bar-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .bar-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.84rem;
+      margin-bottom: 0.3rem;
+      color: #e2e8f0;
+    }
+
+    .bar-meta span:last-child {
+      color: var(--cyan);
+      font-weight: 600;
+    }
+
+    .bar-track {
+      height: 10px;
+      background: rgba(30, 41, 59, 0.85);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.6s ease;
+    }
+
+    .fill-cyan { background: linear-gradient(90deg, #0284c7, var(--cyan)); }
+    .fill-violet { background: linear-gradient(90deg, #7e22ce, var(--violet)); }
+    .fill-emerald { background: linear-gradient(90deg, #059669, var(--emerald)); }
+    .fill-amber { background: linear-gradient(90deg, #d97706, var(--amber)); }
+    .fill-slate { background: linear-gradient(90deg, #475569, #94a3b8); }
+
+    .qc-note {
+      margin-top: 1rem;
+      padding: 0.75rem 0.95rem;
+      border-radius: 9px;
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid rgba(16, 185, 129, 0.26);
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+
+    .qc-note strong {
+      color: var(--emerald);
+    }
+
+    /* Interactive Sample Explorer Controls */
+    .explorer-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.85rem;
+      margin-bottom: 1rem;
+    }
+
+    .view-tabs {
+      display: flex;
+      gap: 0.45rem;
+      flex-wrap: wrap;
+    }
+
+    .view-tab {
+      background: rgba(6, 10, 20, 0.88);
+      color: var(--text-muted);
+      border: 1px solid rgba(168, 85, 247, 0.3);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .view-tab.active,
+    .view-tab:hover {
+      color: #fff;
+      background: rgba(168, 85, 247, 0.26);
+      border-color: var(--violet);
+    }
+
+    .table-scroll {
+      width: 100%;
+      overflow-x: auto;
+      border-radius: 12px;
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      background: rgba(4, 8, 17, 0.82);
+    }
+
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.87rem;
+      min-width: 680px;
+    }
+
+    .data-table th {
+      text-align: left;
+      padding: 0.85rem 1rem;
+      background: rgba(15, 23, 42, 0.95);
+      color: var(--cyan);
+      font-weight: 600;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
+      white-space: nowrap;
+    }
+
+    .data-table td {
+      padding: 0.8rem 1rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+      color: #e2e8f0;
+      vertical-align: top;
+    }
+
+    .data-table tbody tr:hover {
+      background: rgba(56, 189, 248, 0.06);
+    }
+
+    .data-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .val-cell {
+      font-weight: 700;
+      color: var(--emerald);
+      white-space: nowrap;
+    }
+
+    .signal-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1rem;
+    }
+
+    .signal-card {
+      background: rgba(6, 10, 20, 0.78);
+      border: 1px solid rgba(168, 85, 247, 0.25);
+      border-radius: 12px;
+      padding: 1.25rem;
+    }
+
+    .signal-card h4 {
+      color: #f8fafc;
+      font-size: 1rem;
+      margin: 0.45rem 0 0.4rem;
+    }
+
+    .signal-card p {
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .buyer-line {
+      font-size: 0.82rem;
+      color: #cbd5e1;
+      padding-top: 0.55rem;
+      border-top: 1px solid rgba(148, 163, 184, 0.14);
+    }
+
+    .buyer-line strong {
+      color: var(--cyan);
+    }
+
+    .privacy-foot {
+      margin-top: 0.85rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    .hidden-view {
+      display: none !important;
     }
 
     /* Timeline */
@@ -708,7 +959,8 @@
     }
 
     @media (max-width: 640px) {
-      .grid {
+      .grid,
+      .charts-grid {
         grid-template-columns: 1fr;
       }
       .glass-panel {
@@ -721,7 +973,7 @@
         padding: 1.4rem;
       }
       .nav-links {
-        gap: 0.85rem;
+        gap: 0.75rem;
       }
     }
   </style>
@@ -739,6 +991,7 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#case-study">Data Sample</a>
         <a href="#experience">Background</a>
         <a href="#connect" class="nav-cta">Connect</a>
       </div>
@@ -760,10 +1013,11 @@
     <p class="hero-tagline">IT Support &amp; Systems Specialist &bull; Per Scholas AI-Enabled Healthcare IT Trainee</p>
     <p class="hero-sub">
       Preparing for CompTIA A+ certification with a roadmap toward Cybersecurity—combining custom PC builds,
-      public-records data automation workflows, hardware diagnostics, and technical support in four languages.
+      public-records data organization &amp; analysis, hardware diagnostics, and technical support in four languages.
     </p>
     <div class="hero-actions">
-      <a href="#projects" class="button primary">Explore My IT Projects</a>
+      <a href="#case-study" class="button primary">View Live Data Sample</a>
+      <a href="#projects" class="button secondary">Explore IT Projects</a>
       <a href="#connect" class="button secondary">Contact Me</a>
     </div>
   </header>
@@ -777,7 +1031,7 @@
         technical troubleshooting, and structured data workflows. Currently enrolled in the
         <strong>AI-Enabled Healthcare IT</strong> program at <strong>Per Scholas</strong> and preparing for
         <strong>CompTIA A+</strong> certification—with plans to specialize in <strong>Cybersecurity</strong> immediately
-        after—I bring disciplined problem-solving and direct technical execution to every environment.
+        after—I bring disciplined problem-solving and clean data organization to every technical environment.
       </p>
       <div class="highlights-row">
         <div class="highlight-stat">
@@ -841,15 +1095,15 @@
 
         <div class="card skill-card" data-category="network">
           <div>
-            <h3>Data Extraction &amp; Automation</h3>
-            <p>Structured public-records sourcing, spreadsheet normalization, and automated outreach pipelines.</p>
+            <h3>Data Extraction &amp; Organization</h3>
+            <p>Structured public-records sourcing, multi-town schema normalization, and automated outreach pipelines.</p>
             <ul class="card-bullets">
-              <li>County &amp; municipal public records (OPRA) permit log collection</li>
-              <li>Data cleaning, deduplication, and schema structuring in Google Sheets</li>
-              <li>Automated campaign sequencing and tracking with GMass</li>
+              <li>County &amp; municipal public records (OPRA) permit log acquisition &amp; auditing</li>
+              <li>Data cleaning, 21-column normalization, and anomaly flagging in Excel / Google Sheets</li>
+              <li>Turning raw municipal records into buyer-mapped B2B lead intelligence</li>
             </ul>
           </div>
-          <div class="tags"><span>Google Sheets</span><span>Data Parsing</span><span>GMass</span></div>
+          <div class="tags"><span>Excel / Sheets</span><span>Data Cleaning</span><span>OPRA Analytics</span></div>
         </div>
 
         <div class="card skill-card" data-category="ops">
@@ -867,7 +1121,7 @@
       </div>
     </section>
 
-    <!-- Projects & Hands-On Work (Balanced 6-Card Grid) -->
+    <!-- Projects & Hands-On Work -->
     <section id="projects" class="glass-panel">
       <h2>IT Projects &amp; Hands-On Builds</h2>
       <div class="grid">
@@ -876,8 +1130,8 @@
             <div class="card-top">
               <span class="tag-pill">Data &amp; Automation</span>
             </div>
-            <h3>County Public Records Lead Pipeline</h3>
-            <p>Requested commercial building permit logs and site plan records from county offices, cleaned and structured the raw records in Google Sheets, and built a targeted B2B outreach workflow.</p>
+            <h3>Municipal Permit Data Intelligence Pipeline</h3>
+            <p>Acquired July 2026 OPRA records across 4 NJ municipalities, normalized 30 commercial records ($3.89M+ documented value) into structured workbooks, and mapped 9 signals to B2B buyers.</p>
           </div>
           <button type="button" class="detail-btn" data-project="leads">Inspect Project Details</button>
         </div>
@@ -932,9 +1186,213 @@
               <span class="tag-pill">Web &amp; Git</span>
             </div>
             <h3>GitHub Pages IT Portfolio</h3>
-            <p>Built and deployed a responsive web portfolio using semantic HTML5, modern CSS glassmorphism, interactive Canvas particle physics, and direct email integration.</p>
+            <p>Built and deployed a responsive web portfolio using semantic HTML5, modern CSS glassmorphism, interactive data visualizations, and direct email integration.</p>
           </div>
           <button type="button" class="detail-btn" data-project="portfolio">Inspect Project Details</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Live Case Study: Municipal Permit Data Sample -->
+    <section id="case-study" class="glass-panel">
+      <h2>Live Data Sample: Municipal Permit Intelligence (July 2026)</h2>
+      <p class="case-intro">
+        Real structured sample from my OPRA public-records data project—transforming raw municipal permit PDFs from
+        <strong>Cranbury Twp</strong>, <strong>Hightstown Boro</strong>, <strong>Berlin Twp</strong>, and
+        <strong>Jamesburg Boro</strong> into normalized tables, statistical summaries, and buyer-ready commercial signals.
+      </p>
+
+      <!-- Executive KPI Cards -->
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-value">$3.89M</div>
+          <div class="kpi-label">Documented Commercial Value</div>
+          <div class="kpi-sub">24 priced permits (Mean: $162.1K | Median: $27.5K)</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">30 Records</div>
+          <div class="kpi-label">4 Municipalities Unified</div>
+          <div class="kpi-sub">Normalized into 21-field master schema</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">9 Signals</div>
+          <div class="kpi-label">Mapped to 6 Buyer Verticals</div>
+          <div class="kpi-sub">Logistics, HVAC, Biotech, Retail &amp; Facilities</div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">61.1%</div>
+          <div class="kpi-label">Multi-Trade Permits (Cranbury)</div>
+          <div class="kpi-sub">11 of 18 permits span 2–4 trades ($53.7K fees)</div>
+        </div>
+      </div>
+
+      <!-- Visual Charts -->
+      <div class="charts-grid">
+        <div class="chart-box">
+          <h3>Commercial Value by Municipality</h3>
+          <p class="chart-caption">Share of $3,889,483 documented commercial value across 4 OPRA releases</p>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Cranbury Twp (18 records)</span>
+              <span>$2,385,176 (61.3%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-cyan" style="width: 61.3%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Hightstown Boro (5 records)</span>
+              <span>$1,209,442 (31.1%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-violet" style="width: 31.1%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Berlin Twp (3 records)</span>
+              <span>$294,865 (7.6%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-emerald" style="width: 7.6%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Jamesburg Boro (4 records)</span>
+              <span>COs / Unpriced Filings</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-slate" style="width: 4%;"></div></div>
+          </div>
+
+          <div class="qc-note">
+            <strong>Key Pattern:</strong> Two industrial permits for tenant <em>Flow X</em> ($1,407,324 combined) account for 59.0% of Cranbury's monthly construction value.
+          </div>
+        </div>
+
+        <div class="chart-box">
+          <h3>Cranbury Twp Trade Breakdown (n = 18)</h3>
+          <p class="chart-caption">Cranbury OPRA #146-26 &bull; Est. Value: $2,385,176 &bull; Fees Paid: $53,706 (2.25%)</p>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Building Work</span>
+              <span>12 permits (67%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-cyan" style="width: 66.7%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Electrical Work</span>
+              <span>12 permits (67%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-violet" style="width: 66.7%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Fire Protection</span>
+              <span>8 permits (44%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-amber" style="width: 44.4%;"></div></div>
+          </div>
+
+          <div class="bar-row">
+            <div class="bar-meta">
+              <span>Plumbing Work</span>
+              <span>6 permits (33%)</span>
+            </div>
+            <div class="bar-track"><div class="bar-fill fill-emerald" style="width: 33.3%;"></div></div>
+          </div>
+
+          <div class="qc-note">
+            <strong>Data Hygiene Standard:</strong> Source-form ZIP/state anomalies (e.g., Centennial CO 80112 &amp; Pompton Plains NJ 07444) were explicitly flagged in audit notes rather than silently overwritten.
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Sample Explorer -->
+      <div class="explorer-controls">
+        <div class="view-tabs" id="sample-view-tabs">
+          <button type="button" class="view-tab active" data-view="table">Permit Sample Table</button>
+          <button type="button" class="view-tab" data-view="signals">Top Market Signals &amp; Buyers</button>
+        </div>
+
+        <div class="filter-bar" id="town-filters">
+          <button type="button" class="filter-btn active" data-town="all">All Towns</button>
+          <button type="button" class="filter-btn" data-town="Cranbury Twp">Cranbury</button>
+          <button type="button" class="filter-btn" data-town="Hightstown Boro">Hightstown</button>
+          <button type="button" class="filter-btn" data-town="Berlin Twp">Berlin</button>
+          <button type="button" class="filter-btn" data-town="Jamesburg Boro">Jamesburg</button>
+        </div>
+      </div>
+
+      <!-- View A: Sanitized Permit Table -->
+      <div id="permit-table-view">
+        <div class="table-scroll">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Municipality</th>
+                <th>Permit / Ref #</th>
+                <th>Date</th>
+                <th>Facility / Tenant</th>
+                <th>Work Scope</th>
+                <th>Est. Value</th>
+              </tr>
+            </thead>
+            <tbody id="permit-tbody"></tbody>
+          </table>
+        </div>
+        <p class="privacy-foot">
+          Sample extract curated from July 2026 OPRA workbooks. Owner and contractor phone numbers are omitted from this public web view for privacy hygiene.
+        </p>
+      </div>
+
+      <!-- View B: Top Signals & Buyer Mapping -->
+      <div id="signals-view" class="hidden-view">
+        <div class="signal-grid">
+          <div class="signal-card">
+            <span class="tag-pill">Cranbury Twp &bull; $1.41M Combined</span>
+            <h4>New Warehouse Tenant — "Flow X"</h4>
+            <p>Two same-month permits at 26 Heights Cranbury Station Rd: $487,324 for 58 dock pit levelers + $920,000 for full warehouse pallet racking.</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Logistics staffing agencies, forklift/racking dealers, 3PL software vendors.</div>
+          </div>
+
+          <div class="signal-card">
+            <span class="tag-pill">Hightstown Boro &bull; ~$1.07M</span>
+            <h4>East Windsor School District HVAC Overhaul</h4>
+            <p>Two linked permits (20260161) issued 7/8/2026 for major HVAC and interior upgrades at Hightstown High School.</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Commercial HVAC contractors, BMS/controls vendors, energy consultants.</div>
+          </div>
+
+          <div class="signal-card">
+            <span class="tag-pill">Hightstown Boro &bull; 6 Properties</span>
+            <h4>Peddie School Multi-Site Facilities Push</h4>
+            <p>Six permits in one month across campus buildings—including a $100K fire alarm replacement, air handlers, furnace/condenser, and 4 water heaters.</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Recurring facilities management firms &amp; mechanical service contract providers.</div>
+          </div>
+
+          <div class="signal-card">
+            <span class="tag-pill">Cranbury Twp &bull; $253K Combined</span>
+            <h4>Home Depot Distribution Center Upgrades</h4>
+            <p>Same-day facility investments on 7/22/2026: $40,000 fire alarm notification system + $213,000 for 6 rooftop make-up air units.</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Industrial HVAC suppliers &amp; commercial fire/life-safety vendors.</div>
+          </div>
+
+          <div class="signal-card">
+            <span class="tag-pill">Cranbury Twp &bull; Life Sciences</span>
+            <h4>Clarke Drive Biotech Micro-Cluster</h4>
+            <p>Boiler upgrade for Keenova Therapeutics ($15K) alongside a new analytical lab floor-drain buildout for tenant "Experic" in the same corporate park.</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Scientific lab equipment suppliers &amp; biotech facilities recruiters.</div>
+          </div>
+
+          <div class="signal-card">
+            <span class="tag-pill">Cranbury &bull; Berlin &bull; Jamesburg</span>
+            <h4>New Commercial Tenant Openings</h4>
+            <p>Londyn Artistry Beauty Salon CO (Cranbury), $250K commercial bank w/ drive-up ATM &amp; $18.9K coffee shop (Berlin), plus B&rarr;M retail conversion (Jamesburg).</p>
+            <div class="buyer-line"><strong>Target Buyers:</strong> Commercial insurance agents, POS/IT vendors, signage &amp; local marketing firms.</div>
+          </div>
         </div>
       </div>
     </section>
@@ -1093,13 +1551,13 @@
               }
             });
           },
-          { rootMargin: "-35% 0px -55% 0px" }
+          { rootMargin: "-30% 0px -60% 0px" }
         );
         sections.forEach((sec) => observer.observe(sec));
       }
 
       // 4. Working Skill Category Filter
-      const filterButtons = document.querySelectorAll(".filter-btn");
+      const filterButtons = document.querySelectorAll("#skill-filters .filter-btn");
       const skillCards = document.querySelectorAll(".skill-card");
       const filterStatus = document.getElementById("filter-status");
 
@@ -1128,16 +1586,88 @@
         });
       });
 
-      // 5. Interactive Project Details Modal
+      // 5. Live Permit Sample Explorer (Real Curated Records — Sanitized)
+      const permitSamples = [
+        { town: "Cranbury Twp", ref: "26-254 / C-26-294", date: "2026-07-20", tenant: "Flow X (Cranbury Brick Yard)", scope: "Warehouse pallet racking for new tenant space", value: "$920,000" },
+        { town: "Hightstown Boro", ref: "20260161 (x2)", date: "2026-07-08", tenant: "East Windsor Regional Schools", scope: "HVAC & interior upgrades at Hightstown High School", value: "~$1,068,442" },
+        { town: "Cranbury Twp", ref: "26-230 / C-26-253", date: "2026-07-01", tenant: "Cranbury Brick Yard LLC", scope: "Install 58 dock pit levelers in warehouse", value: "$487,324" },
+        { town: "Cranbury Twp", ref: "26-245 / C-26-143", date: "2026-07-13", tenant: "RASI Real Estate (Bldg 4)", scope: "Mezzanine packaging line: walls, ceilings, ductwork & RTU", value: "$272,942" },
+        { town: "Berlin Twp", ref: "20260130 A/B", date: "2026-07-13", tenant: "201 Rt 73 North Unit 9", scope: "Commercial banking center fit-out with drive-up ATM", value: "$250,000" },
+        { town: "Cranbury Twp", ref: "26-260 / C-26-301", date: "2026-07-22", tenant: "Home Depot Distribution", scope: "Install 6 rooftop make-up air units (direct replacement)", value: "$213,000" },
+        { town: "Cranbury Twp", ref: "26-270 / C-26-300", date: "2026-07-30", tenant: "Kerzner Associates #1 LLC", scope: "Tenant fit-out: 17.5-ton & 7.5-ton HVAC units, gas & plumbing", value: "$212,800" },
+        { town: "Hightstown Boro", ref: "20260164", date: "2026-07-17", tenant: "Peddie School (Avery Dorm)", scope: "Full replacement of existing fire alarm system", value: "$100,000" },
+        { town: "Cranbury Twp", ref: "26-256 / C-25-006", date: "2026-07-22", tenant: "Home Depot Distribution", scope: "Fire alarm system notification devices", value: "$40,000" },
+        { town: "Berlin Twp", ref: "20260126", date: "2026-07-08", tenant: "795 Rt 73 South Unit 1605/1", scope: "Replace 7,600 sq ft flat roof with Mule Hide TPO", value: "$26,000" },
+        { town: "Cranbury Twp", ref: "26-252 / C-26-282", date: "2026-07-20", tenant: "Bentall Green Oaks", scope: "Low-voltage Cat 6 structured computer cabling", value: "$20,550" },
+        { town: "Hightstown Boro", ref: "20260172 / 173", date: "2026-07-27", tenant: "Peddie School (2 Sites)", scope: "Furnace, condensers, 2 air handlers & panel work", value: "$41,000" },
+        { town: "Berlin Twp", ref: "20260098", date: "2026-07-07", tenant: "443 Rt 73 North Unit C0003", scope: "New coffee shop commercial tenant fit-out", value: "$18,865" },
+        { town: "Cranbury Twp", ref: "26-236 / C-26-216", date: "2026-07-06", tenant: "Keenova Therapeutics", scope: "Replace 780,000 BTU/HR gas-fired hot water boiler", value: "$15,000" },
+        { town: "Cranbury Twp", ref: "23-215+F / C-26-321", date: "2026-07-29", tenant: "Londyn Artistry Beauty Salon", scope: "New salon fit-out: HVAC, electrical sub-panel & fire alarm", value: "CO Issued" },
+        { town: "Jamesburg Boro", ref: "ELEC-26-06168", date: "2026-07-15", tenant: "Jersey Auto Supply", scope: "Fire alarm system for windowless mercantile basement", value: "Active Permit" },
+        { town: "Jamesburg Boro", ref: "FIRE-25-00916", date: "2026-07-13", tenant: "Alpine Refrigeration", scope: "Commercial HVAC equipment upgrades (Business use)", value: "Active Permit" },
+        { town: "Jamesburg Boro", ref: "CERT-26-004235", date: "2026-07-10", tenant: "5 East Railroad Ave", scope: "Alteration B to M use (office to retail storefront conversion)", value: "CO Issued" }
+      ];
+
+      const permitTbody = document.getElementById("permit-tbody");
+      function renderPermitRows(townFilter) {
+        if (!permitTbody) return;
+        const filtered = townFilter === "all"
+          ? permitSamples
+          : permitSamples.filter((row) => row.town === townFilter);
+
+        permitTbody.innerHTML = filtered
+          .map(
+            (r) => `
+            <tr>
+              <td><strong>${r.town}</strong></td>
+              <td>${r.ref}</td>
+              <td>${r.date}</td>
+              <td>${r.tenant}</td>
+              <td>${r.scope}</td>
+              <td class="val-cell">${r.value}</td>
+            </tr>`
+          )
+          .join("");
+      }
+      renderPermitRows("all");
+
+      const townBtns = document.querySelectorAll("#town-filters .filter-btn");
+      townBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          townBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          renderPermitRows(btn.getAttribute("data-town"));
+        });
+      });
+
+      const viewTabs = document.querySelectorAll("#sample-view-tabs .view-tab");
+      const tableView = document.getElementById("permit-table-view");
+      const signalsView = document.getElementById("signals-view");
+      const townFilterBar = document.getElementById("town-filters");
+
+      viewTabs.forEach((tab) => {
+        tab.addEventListener("click", () => {
+          viewTabs.forEach((t) => t.classList.remove("active"));
+          tab.classList.add("active");
+
+          const showTable = tab.getAttribute("data-view") === "table";
+          if (tableView) tableView.classList.toggle("hidden-view", !showTable);
+          if (signalsView) signalsView.classList.toggle("hidden-view", showTable);
+          if (townFilterBar) townFilterBar.classList.toggle("hidden-view", !showTable);
+        });
+      });
+
+      // 6. Interactive Project Details Modal
       const projectData = {
         leads: {
-          tag: "Data Gathering & Automation",
-          title: "County Public Records B2B Lead Pipeline",
-          desc: "Built an end-to-end data collection and outreach workflow using public municipal and county records.",
+          tag: "Data Gathering & Analytics",
+          title: "Municipal Permit Data Intelligence Pipeline",
+          desc: "Built an end-to-end public-records ETL and commercial intelligence workflow across four NJ municipalities (July 2026).",
           bullets: [
-            "Submitted formal public records (OPRA) requests to county and municipal offices for commercial building permit logs and site plan approvals.",
-            "Extracted, cleaned, and organized raw permit records into structured tracking tables in Google Sheets.",
-            "Connected the cleaned dataset to automated outreach campaigns using GMass."
+            "Submitted formal OPRA requests to Cranbury Twp, Hightstown Boro, Berlin Twp, and Jamesburg Boro for commercial building permits and COs.",
+            "Normalized 30 commercial records ($3,889,483 documented value across 24 priced entries) into clean 21-column Excel/Google Sheets tables.",
+            "Flagged source-form state/ZIP anomalies explicitly for audit transparency rather than silently altering municipal source data.",
+            "Distilled raw rows into 9 high-intent B2B market signals mapped to 6 buyer verticals (logistics staffing, HVAC/fire suppliers, commercial insurance, and lab vendors)."
           ]
         },
         pcbuild: {
@@ -1183,10 +1713,10 @@
         portfolio: {
           tag: "Frontend & Version Control",
           title: "GitHub Pages Interactive IT Portfolio",
-          desc: "Designed and deployed a responsive web application hosted on GitHub Pages.",
+          desc: "Designed and deployed a zero-dependency web application hosted on GitHub Pages.",
           bullets: [
             "Built semantic HTML5 sections, glassmorphism styling, and responsive grids.",
-            "Implemented category filtering, modal inspection dialogs, scroll-spy navigation, and an integrated email contact form.",
+            "Integrated interactive KPI dashboards, custom bar charts, town-filtered permit tables, and modal inspection dialogs.",
             "Added an HTML5 Canvas particle network that reacts to cursor movement."
           ]
         }
@@ -1234,7 +1764,7 @@
         });
       }
 
-      // 6. Inline AJAX Contact Form + Fallback Email Buttons -> morgrem@gmail.com
+      // 7. Inline AJAX Contact Form + Fallback Email Buttons -> morgrem@gmail.com
       const contactForm = document.getElementById("contact-form");
       const formStatus = document.getElementById("form-status");
       const submitEmailBtn = document.getElementById("submit-email-btn");
@@ -1296,7 +1826,7 @@
         });
       }
 
-      // 7. Cursor-Reactive Cyber Constellation Canvas
+      // 8. Cursor-Reactive Cyber Constellation Canvas
       const canvas = document.getElementById("network-canvas");
       if (canvas) {
         const ctx = canvas.getContext("2d");
