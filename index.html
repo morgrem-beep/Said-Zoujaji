@@ -15,7 +15,6 @@
       --cyan: #38bdf8;
       --violet: #a855f7;
       --emerald: #10b981;
-      --amber: #f59e0b;
       --linkedin: #0a66c2;
     }
 
@@ -90,7 +89,7 @@
     }
 
     .nav-inner {
-      max-width: 1040px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 0.9rem 1.35rem;
       display: flex;
@@ -114,14 +113,14 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 1.15rem;
+      gap: 1.25rem;
       flex-wrap: wrap;
     }
 
     .nav-links a {
       color: var(--text-muted);
       text-decoration: none;
-      font-size: 0.92rem;
+      font-size: 0.94rem;
       font-weight: 500;
       cursor: pointer;
       transition: color 0.2s ease;
@@ -299,7 +298,7 @@
 
     /* Panels */
     .container {
-      max-width: 1040px;
+      max-width: 1020px;
       margin: 0 auto;
       padding: 0 1.35rem 3.75rem;
     }
@@ -503,232 +502,6 @@
       transform: translateY(-1px);
     }
 
-    /* Project Case Study (Plain-English Recruiter Walkthrough) */
-    .case-lead {
-      color: #e2e8f0;
-      font-size: 1.02rem;
-      margin-bottom: 0.75rem;
-    }
-
-    .case-intro {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-      margin-bottom: 1.65rem;
-    }
-
-    .workflow-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 1rem;
-      margin-bottom: 1.65rem;
-    }
-
-    .workflow-step {
-      background: rgba(6, 10, 20, 0.78);
-      border: 1px solid rgba(56, 189, 248, 0.24);
-      border-radius: 13px;
-      padding: 1.25rem;
-      position: relative;
-    }
-
-    .step-num {
-      display: inline-block;
-      font-size: 0.74rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--cyan);
-      background: rgba(56, 189, 248, 0.14);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 0.2rem 0.6rem;
-      border-radius: 6px;
-      margin-bottom: 0.65rem;
-    }
-
-    .workflow-step h3 {
-      font-size: 1.02rem;
-      color: #f8fafc;
-      margin-bottom: 0.45rem;
-    }
-
-    .workflow-step p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      line-height: 1.55;
-    }
-
-    .value-strip {
-      background: rgba(16, 185, 129, 0.07);
-      border: 1px solid rgba(16, 185, 129, 0.28);
-      border-radius: 13px;
-      padding: 1.35rem 1.5rem;
-      margin-bottom: 1.85rem;
-    }
-
-    .value-strip h3 {
-      font-size: 1rem;
-      color: var(--emerald);
-      margin-bottom: 0.75rem;
-    }
-
-    .value-items {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 0.85rem 1.35rem;
-    }
-
-    .value-item {
-      font-size: 0.89rem;
-      color: #cbd5e1;
-      line-height: 1.5;
-    }
-
-    .value-item strong {
-      color: #f8fafc;
-    }
-
-    .explorer-header {
-      margin-bottom: 0.9rem;
-    }
-
-    .explorer-header h3 {
-      font-size: 1.08rem;
-      color: #f8fafc;
-      margin-bottom: 0.2rem;
-    }
-
-    .explorer-header p {
-      font-size: 0.88rem;
-      color: var(--text-muted);
-    }
-
-    /* Interactive Sample Explorer Controls */
-    .explorer-controls {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 0.85rem;
-      margin-bottom: 1rem;
-    }
-
-    .view-tabs {
-      display: flex;
-      gap: 0.45rem;
-      flex-wrap: wrap;
-    }
-
-    .view-tab {
-      background: rgba(6, 10, 20, 0.88);
-      color: var(--text-muted);
-      border: 1px solid rgba(168, 85, 247, 0.3);
-      padding: 0.5rem 1rem;
-      border-radius: 8px;
-      font-size: 0.86rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .view-tab.active,
-    .view-tab:hover {
-      color: #fff;
-      background: rgba(168, 85, 247, 0.26);
-      border-color: var(--violet);
-    }
-
-    .table-scroll {
-      width: 100%;
-      overflow-x: auto;
-      border-radius: 12px;
-      border: 1px solid rgba(56, 189, 248, 0.2);
-      background: rgba(4, 8, 17, 0.82);
-    }
-
-    .data-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 0.87rem;
-      min-width: 680px;
-    }
-
-    .data-table th {
-      text-align: left;
-      padding: 0.85rem 1rem;
-      background: rgba(15, 23, 42, 0.95);
-      color: var(--cyan);
-      font-weight: 600;
-      border-bottom: 1px solid rgba(56, 189, 248, 0.22);
-      white-space: nowrap;
-    }
-
-    .data-table td {
-      padding: 0.8rem 1rem;
-      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
-      color: #e2e8f0;
-      vertical-align: top;
-    }
-
-    .data-table tbody tr:hover {
-      background: rgba(56, 189, 248, 0.06);
-    }
-
-    .data-table tbody tr:last-child td {
-      border-bottom: none;
-    }
-
-    .val-cell {
-      font-weight: 700;
-      color: var(--emerald);
-      white-space: nowrap;
-    }
-
-    .signal-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 1rem;
-    }
-
-    .signal-card {
-      background: rgba(6, 10, 20, 0.78);
-      border: 1px solid rgba(168, 85, 247, 0.25);
-      border-radius: 12px;
-      padding: 1.25rem;
-    }
-
-    .signal-card h4 {
-      color: #f8fafc;
-      font-size: 1rem;
-      margin: 0.45rem 0 0.4rem;
-    }
-
-    .signal-card p {
-      color: var(--text-muted);
-      font-size: 0.86rem;
-      margin-bottom: 0.65rem;
-    }
-
-    .buyer-line {
-      font-size: 0.82rem;
-      color: #cbd5e1;
-      padding-top: 0.55rem;
-      border-top: 1px solid rgba(148, 163, 184, 0.14);
-    }
-
-    .buyer-line strong {
-      color: var(--cyan);
-    }
-
-    .privacy-foot {
-      margin-top: 0.85rem;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-
-    .hidden-view {
-      display: none !important;
-    }
-
     /* Timeline */
     .timeline {
       border-left: 2px solid rgba(56, 189, 248, 0.32);
@@ -860,7 +633,7 @@
       color: var(--emerald);
     }
 
-    /* Modal */
+    /* Modal & Sample Table */
     .modal-backdrop {
       position: fixed;
       inset: 0;
@@ -881,8 +654,10 @@
       background: #0d1528;
       border: 1px solid rgba(56, 189, 248, 0.5);
       border-radius: 16px;
-      max-width: 560px;
+      max-width: 640px;
       width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
       padding: 2rem;
       position: relative;
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
@@ -912,18 +687,69 @@
 
     .modal-box p {
       color: var(--text-muted);
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       margin-bottom: 1rem;
     }
 
     .modal-box ul {
       padding-left: 1.25rem;
       color: #cbd5e1;
-      font-size: 0.93rem;
+      font-size: 0.92rem;
     }
 
     .modal-box li {
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.48rem;
+    }
+
+    .sample-wrap {
+      margin-top: 1.15rem;
+      border-radius: 10px;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      overflow-x: auto;
+      background: rgba(5, 9, 19, 0.88);
+    }
+
+    .sample-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--cyan);
+      padding: 0.6rem 0.85rem;
+      background: rgba(15, 23, 42, 0.95);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+    .sample-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+    }
+
+    .sample-table th,
+    .sample-table td {
+      text-align: left;
+      padding: 0.6rem 0.85rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .sample-table th {
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .sample-table td {
+      color: #e2e8f0;
+    }
+
+    .sample-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .sample-val {
+      color: var(--emerald);
+      font-weight: 600;
+      white-space: nowrap;
     }
 
     /* Footer */
@@ -966,7 +792,6 @@
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
-        <a href="#case-study">Case Study</a>
         <a href="#experience">Background</a>
         <a href="#connect" class="nav-cta">Connect</a>
       </div>
@@ -991,8 +816,7 @@
       public-records data organization &amp; automation, hardware diagnostics, and technical support in four languages.
     </p>
     <div class="hero-actions">
-      <a href="#case-study" class="button primary">See Featured Case Study</a>
-      <a href="#projects" class="button secondary">Explore IT Projects</a>
+      <a href="#projects" class="button primary">Explore My IT Projects</a>
       <a href="#connect" class="button secondary">Contact Me</a>
     </div>
   </header>
@@ -1071,14 +895,14 @@
         <div class="card skill-card" data-category="network">
           <div>
             <h3>Data Extraction &amp; Organization</h3>
-            <p>Structured public-records sourcing, multi-town schema normalization, and automated outreach pipelines.</p>
+            <p>Structured public-records sourcing, spreadsheet normalization, and automated outreach pipelines.</p>
             <ul class="card-bullets">
-              <li>County &amp; municipal public records (OPRA) permit log acquisition &amp; auditing</li>
-              <li>Data cleaning, 21-column normalization, and anomaly flagging in Excel / Google Sheets</li>
-              <li>Turning raw municipal records into buyer-mapped B2B lead intelligence</li>
+              <li>Municipal public records (OPRA) permit log collection &amp; error auditing</li>
+              <li>Cleaning and organizing messy records into structured Excel / Google Sheets tables</li>
+              <li>Turning raw permit logs into actionable B2B lead lists and outreach workflows</li>
             </ul>
           </div>
-          <div class="tags"><span>Excel / Sheets</span><span>Data Cleaning</span><span>OPRA Analytics</span></div>
+          <div class="tags"><span>Excel / Sheets</span><span>Data Cleaning</span><span>OPRA Records</span></div>
         </div>
 
         <div class="card skill-card" data-category="ops">
@@ -1105,10 +929,10 @@
             <div class="card-top">
               <span class="tag-pill">Data &amp; Automation</span>
             </div>
-            <h3>Municipal Permit Data Intelligence Pipeline</h3>
-            <p>Requested public construction records from 4 towns, cleaned and structured 30 commercial records ($3.89M in active projects) into a master database, and matched them to B2B service providers.</p>
+            <h3>Municipal Permit Data &amp; Lead Pipeline</h3>
+            <p>Requested public construction records from local towns, organized raw filings into a clean spreadsheet database, audited source errors, and matched active commercial projects to service vendors.</p>
           </div>
-          <button type="button" class="detail-btn" data-project="leads">Inspect Project Details</button>
+          <button type="button" class="detail-btn" data-project="leads">View Sample &amp; Details</button>
         </div>
 
         <div class="card project-card">
@@ -1161,161 +985,9 @@
               <span class="tag-pill">Web &amp; Git</span>
             </div>
             <h3>GitHub Pages IT Portfolio</h3>
-            <p>Built and deployed a responsive web portfolio using semantic HTML5, modern CSS glassmorphism, interactive case-study tables, and direct email integration.</p>
+            <p>Built and deployed a responsive web portfolio using semantic HTML5, modern CSS glassmorphism, interactive project modals, and direct email integration.</p>
           </div>
           <button type="button" class="detail-btn" data-project="portfolio">Inspect Project Details</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- Featured Case Study: Plain-English Recruiter Walkthrough + Interactive Proof -->
-    <section id="case-study" class="glass-panel">
-      <h2>Case Study: Turning Public Records Into Business Intelligence</h2>
-      <p class="case-lead">
-        <strong>The Problem:</strong> Every month, towns issue public construction permits and Certificates of Occupancy
-        when businesses open, renovate warehouses, or upgrade major systems—but that data sits buried inside messy,
-        unformatted municipal PDFs that local vendors never see in time.
-      </p>
-      <p class="case-intro">
-        <strong>What I Built:</strong> I created an end-to-end data pipeline using official Open Public Records Act
-        (OPRA) requests across four New Jersey municipalities (<strong>Cranbury</strong>, <strong>Hightstown</strong>,
-        <strong>Berlin</strong>, and <strong>Jamesburg</strong>), transforming raw government logs into a clean,
-        searchable spreadsheet database and actionable B2B lead reports.
-      </p>
-
-      <!-- 4-Step Plain-English Workflow -->
-      <div class="workflow-grid">
-        <div class="workflow-step">
-          <span class="step-num">Step 1 // Acquisition</span>
-          <h3>Requested Official Records</h3>
-          <p>Submitted formal OPRA requests to municipal clerks to obtain monthly commercial building permits, trade breakdowns, and Certificates of Occupancy.</p>
-        </div>
-
-        <div class="workflow-step">
-          <span class="step-num">Step 2 // Data Hygiene</span>
-          <h3>Cleaned &amp; Standardized Data</h3>
-          <p>Parsed raw entries into a structured 21-column Excel &amp; Google Sheets database—standardizing dates, addresses, project scopes, and auditing source-form ZIP/state typos instead of hiding errors.</p>
-        </div>
-
-        <div class="workflow-step">
-          <span class="step-num">Step 3 // Pattern Analysis</span>
-          <h3>Spotted Real Business Events</h3>
-          <p>Filtered 30 commercial projects ($3.89M in documented work) to pinpoint companies actively hiring, opening new storefronts, or upgrading IT, HVAC, and fire systems.</p>
-        </div>
-
-        <div class="workflow-step">
-          <span class="step-num">Step 4 // Practical Use</span>
-          <h3>Matched Signals to Buyers</h3>
-          <p>Packaged the findings into a buyer playbook connecting each project to vendors who need that exact timing—such as IT cabling installers, security integrators, HVAC suppliers, and staffing firms.</p>
-        </div>
-      </div>
-
-      <!-- Recruiter Translation Strip -->
-      <div class="value-strip">
-        <h3>What This Project Demonstrates for IT &amp; Operations Roles</h3>
-        <div class="value-items">
-          <div class="value-item">
-            <strong>Structured Data Management:</strong> Turning unstructured documents into clean, reliable 21-field schemas in Excel and Google Sheets.
-          </div>
-          <div class="value-item">
-            <strong>Attention to Detail &amp; Auditing:</strong> Catching and documenting source data inconsistencies (like mismatched ZIP codes) for full transparency.
-          </div>
-          <div class="value-item">
-            <strong>Business &amp; Technical Translation:</strong> Connecting raw technical logs (like Cat 6 cabling or fire-alarm permits) to real operational needs.
-          </div>
-          <div class="value-item">
-            <strong>Workflow Automation:</strong> Organizing contact records for targeted, repeatable outreach pipelines using Google Sheets and GMass.
-          </div>
-        </div>
-      </div>
-
-      <!-- Interactive Sample Proof -->
-      <div class="explorer-header">
-        <h3>Interactive Proof: Explore the Cleaned Dataset</h3>
-        <p>Filter the actual cleaned permit records by town or switch tabs to see how raw permits translate into real business opportunities.</p>
-      </div>
-
-      <div class="explorer-controls">
-        <div class="view-tabs" id="sample-view-tabs">
-          <button type="button" class="view-tab active" data-view="table">Cleaned Permit Records (18 Samples)</button>
-          <button type="button" class="view-tab" data-view="signals">How Records Become Leads (6 Examples)</button>
-        </div>
-
-        <div class="filter-bar" id="town-filters">
-          <button type="button" class="filter-btn active" data-town="all">All 4 Towns</button>
-          <button type="button" class="filter-btn" data-town="Cranbury Twp">Cranbury</button>
-          <button type="button" class="filter-btn" data-town="Hightstown Boro">Hightstown</button>
-          <button type="button" class="filter-btn" data-town="Berlin Twp">Berlin</button>
-          <button type="button" class="filter-btn" data-town="Jamesburg Boro">Jamesburg</button>
-        </div>
-      </div>
-
-      <!-- View A: Sanitized Permit Table -->
-      <div id="permit-table-view">
-        <div class="table-scroll">
-          <table class="data-table">
-            <thead>
-              <tr>
-                <th>Municipality</th>
-                <th>Permit / Ref #</th>
-                <th>Date</th>
-                <th>Business / Site</th>
-                <th>What Was Approved</th>
-                <th>Project Scale</th>
-              </tr>
-            </thead>
-            <tbody id="permit-tbody"></tbody>
-          </table>
-        </div>
-        <p class="privacy-foot">
-          Sample extract from my July 2026 OPRA dataset. Owner and contractor phone numbers are omitted from this public web view for privacy.
-        </p>
-      </div>
-
-      <!-- View B: Top Signals & Buyer Mapping -->
-      <div id="signals-view" class="hidden-view">
-        <div class="signal-grid">
-          <div class="signal-card">
-            <span class="tag-pill">Warehouse Expansion &bull; Cranbury</span>
-            <h4>New Warehouse Tenant — "Flow X"</h4>
-            <p>Two permits in one month at 26 Heights Cranbury Station Rd: $487,324 for 58 loading dock levelers plus $920,000 for full warehouse pallet racking—signaling an imminent hiring and logistics ramp-up.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Logistics staffing agencies, forklift/racking dealers, and 3PL software vendors.</div>
-          </div>
-
-          <div class="signal-card">
-            <span class="tag-pill">New Small Business &bull; Cranbury</span>
-            <h4>New Salon Opening — Londyn Artistry</h4>
-            <p>Certificate of Occupancy issued 7/29/2026 after a full salon buildout (HVAC, electrical sub-panel, and fire alarm), meaning the business is opening doors immediately.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Commercial insurance agents, POS/booking software vendors, and local marketing firms.</div>
-          </div>
-
-          <div class="signal-card">
-            <span class="tag-pill">IT Cabling &amp; Facilities &bull; Cranbury</span>
-            <h4>Office Network Cabling &amp; Distribution Upgrades</h4>
-            <p>Identified a $20,550 low-voltage Cat 6 computer wiring permit at 258 Prospect Plains Rd alongside $253,000 in fire-alarm and rooftop HVAC upgrades at Home Depot Distribution.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Managed IT providers, low-voltage integrators, and commercial HVAC/fire suppliers.</div>
-          </div>
-
-          <div class="signal-card">
-            <span class="tag-pill">Recurring Institutional Client &bull; Hightstown</span>
-            <h4>Peddie School Multi-Building Upgrades</h4>
-            <p>Six separate permits in one month across campus buildings—including a $100,000 fire alarm replacement, air handlers, and heating units—showing active, ongoing facility spending.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Facilities management contractors and commercial maintenance providers.</div>
-          </div>
-
-          <div class="signal-card">
-            <span class="tag-pill">Life Sciences Cluster &bull; Cranbury</span>
-            <h4>Biotech Lab Activity on Clarke Drive</h4>
-            <p>Tracked a boiler replacement for Keenova Therapeutics ($15,000) alongside a new analytical-lab floor-drain buildout for tenant "Experic" inside the same corporate park.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Laboratory equipment suppliers and life-sciences facility vendors.</div>
-          </div>
-
-          <div class="signal-card">
-            <span class="tag-pill">New Retail &amp; Banking &bull; Berlin &amp; Jamesburg</span>
-            <h4>New Bank Branch, Coffee Shop &amp; Retail Conversion</h4>
-            <p>Captured a $250,000 commercial bank branch with drive-up ATM and an $18,865 coffee shop fit-out in Berlin Twp, plus an office-to-retail storefront conversion in Jamesburg.</p>
-            <div class="buyer-line"><strong>Who Uses This Intel:</strong> Signage companies, security/ATM integrators, POS providers, and commercial insurers.</div>
-          </div>
         </div>
       </div>
     </section>
@@ -1434,6 +1106,7 @@
       <h3 id="modal-title">Project Title</h3>
       <p id="modal-desc"></p>
       <ul id="modal-bullets"></ul>
+      <div id="modal-extra"></div>
     </div>
   </div>
 
@@ -1487,7 +1160,7 @@
       const categoryDescriptions = {
         all: "Showing all 4 skill areas — select a category to filter.",
         hardware: "Showing Hardware & OS: Custom gaming PC assembly, BIOS tuning, and precision endpoint repair.",
-        network: "Showing Networking & Data: Cisco NetAcad protocols, Windows/Linux diagnostics, and public-records data pipelines.",
+        network: "Showing Networking & Data: Cisco NetAcad protocols, Windows/Linux diagnostics, and public-records data organization.",
         ops: "Showing Support & AI Tools: Tier-1/2 technical resolution, AI productivity workflows, and support in English, French, Arabic, and Moroccan Darija."
       };
 
@@ -1509,89 +1182,58 @@
         });
       });
 
-      // 5. Live Permit Sample Explorer (Real Curated Records — Sanitized)
-      const permitSamples = [
-        { town: "Cranbury Twp", ref: "26-254 / C-26-294", date: "2026-07-20", tenant: "Flow X (Cranbury Brick Yard)", scope: "Warehouse pallet racking for new tenant space", value: "$920,000" },
-        { town: "Hightstown Boro", ref: "20260161 (x2)", date: "2026-07-08", tenant: "East Windsor Regional Schools", scope: "HVAC & interior upgrades at Hightstown High School", value: "~$1,068,442" },
-        { town: "Cranbury Twp", ref: "26-230 / C-26-253", date: "2026-07-01", tenant: "Cranbury Brick Yard LLC", scope: "Install 58 dock pit levelers in warehouse", value: "$487,324" },
-        { town: "Cranbury Twp", ref: "26-245 / C-26-143", date: "2026-07-13", tenant: "RASI Real Estate (Bldg 4)", scope: "Mezzanine packaging line: walls, ceilings, ductwork & RTU", value: "$272,942" },
-        { town: "Berlin Twp", ref: "20260130 A/B", date: "2026-07-13", tenant: "201 Rt 73 North Unit 9", scope: "Commercial banking center fit-out with drive-up ATM", value: "$250,000" },
-        { town: "Cranbury Twp", ref: "26-260 / C-26-301", date: "2026-07-22", tenant: "Home Depot Distribution", scope: "Install 6 rooftop make-up air units (direct replacement)", value: "$213,000" },
-        { town: "Cranbury Twp", ref: "26-270 / C-26-300", date: "2026-07-30", tenant: "Kerzner Associates #1 LLC", scope: "Tenant fit-out: 17.5-ton & 7.5-ton HVAC units, gas & plumbing", value: "$212,800" },
-        { town: "Hightstown Boro", ref: "20260164", date: "2026-07-17", tenant: "Peddie School (Avery Dorm)", scope: "Full replacement of existing fire alarm system", value: "$100,000" },
-        { town: "Cranbury Twp", ref: "26-256 / C-25-006", date: "2026-07-22", tenant: "Home Depot Distribution", scope: "Fire alarm system notification devices", value: "$40,000" },
-        { town: "Berlin Twp", ref: "20260126", date: "2026-07-08", tenant: "795 Rt 73 South Unit 1605/1", scope: "Replace 7,600 sq ft flat roof with Mule Hide TPO", value: "$26,000" },
-        { town: "Cranbury Twp", ref: "26-252 / C-26-282", date: "2026-07-20", tenant: "Bentall Green Oaks", scope: "Low-voltage Cat 6 structured computer cabling", value: "$20,550" },
-        { town: "Hightstown Boro", ref: "20260172 / 173", date: "2026-07-27", tenant: "Peddie School (2 Sites)", scope: "Furnace, condensers, 2 air handlers & panel work", value: "$41,000" },
-        { town: "Berlin Twp", ref: "20260098", date: "2026-07-07", tenant: "443 Rt 73 North Unit C0003", scope: "New coffee shop commercial tenant fit-out", value: "$18,865" },
-        { town: "Cranbury Twp", ref: "26-236 / C-26-216", date: "2026-07-06", tenant: "Keenova Therapeutics", scope: "Replace 780,000 BTU/HR gas-fired hot water boiler", value: "$15,000" },
-        { town: "Cranbury Twp", ref: "23-215+F / C-26-321", date: "2026-07-29", tenant: "Londyn Artistry Beauty Salon", scope: "New salon fit-out: HVAC, electrical sub-panel & fire alarm", value: "CO Issued" },
-        { town: "Jamesburg Boro", ref: "ELEC-26-06168", date: "2026-07-15", tenant: "Jersey Auto Supply", scope: "Fire alarm system for windowless mercantile basement", value: "Active Permit" },
-        { town: "Jamesburg Boro", ref: "FIRE-25-00916", date: "2026-07-13", tenant: "Alpine Refrigeration", scope: "Commercial HVAC equipment upgrades (Business use)", value: "Active Permit" },
-        { town: "Jamesburg Boro", ref: "CERT-26-004235", date: "2026-07-10", tenant: "5 East Railroad Ave", scope: "Alteration B to M use (office to retail storefront conversion)", value: "CO Issued" }
-      ];
-
-      const permitTbody = document.getElementById("permit-tbody");
-      function renderPermitRows(townFilter) {
-        if (!permitTbody) return;
-        const filtered = townFilter === "all"
-          ? permitSamples
-          : permitSamples.filter((row) => row.town === townFilter);
-
-        permitTbody.innerHTML = filtered
-          .map(
-            (r) => `
-            <tr>
-              <td><strong>${r.town}</strong></td>
-              <td>${r.ref}</td>
-              <td>${r.date}</td>
-              <td>${r.tenant}</td>
-              <td>${r.scope}</td>
-              <td class="val-cell">${r.value}</td>
-            </tr>`
-          )
-          .join("");
-      }
-      renderPermitRows("all");
-
-      const townBtns = document.querySelectorAll("#town-filters .filter-btn");
-      townBtns.forEach((btn) => {
-        btn.addEventListener("click", () => {
-          townBtns.forEach((b) => b.classList.remove("active"));
-          btn.classList.add("active");
-          renderPermitRows(btn.getAttribute("data-town"));
-        });
-      });
-
-      const viewTabs = document.querySelectorAll("#sample-view-tabs .view-tab");
-      const tableView = document.getElementById("permit-table-view");
-      const signalsView = document.getElementById("signals-view");
-      const townFilterBar = document.getElementById("town-filters");
-
-      viewTabs.forEach((tab) => {
-        tab.addEventListener("click", () => {
-          viewTabs.forEach((t) => t.classList.remove("active"));
-          tab.classList.add("active");
-
-          const showTable = tab.getAttribute("data-view") === "table";
-          if (tableView) tableView.classList.toggle("hidden-view", !showTable);
-          if (signalsView) signalsView.classList.toggle("hidden-view", showTable);
-          if (townFilterBar) townFilterBar.classList.toggle("hidden-view", !showTable);
-        });
-      });
-
-      // 6. Interactive Project Details Modal
+      // 5. Interactive Project Details Modal (Including Clean Permit Sample)
       const projectData = {
         leads: {
-          tag: "Data Gathering & Analytics",
-          title: "Municipal Permit Data Intelligence Pipeline",
-          desc: "Built a repeatable workflow that turns raw local government construction records into structured business intelligence.",
+          tag: "Data Organization & Lead Pipeline",
+          title: "Municipal Permit Data & Lead Pipeline",
+          desc: "Requested public construction records from 4 towns, cleaned messy municipal logs into an organized Excel/Sheets database, and spotted businesses expanding or opening before competitors.",
           bullets: [
-            "Submitted formal Open Public Records Act (OPRA) requests to 4 NJ municipalities (Cranbury, Hightstown, Berlin, and Jamesburg) for monthly commercial permit logs.",
-            "Cleaned, deduplicated, and organized 30 commercial records ($3.89M in documented projects) into a standardized 21-column Excel and Google Sheets schema.",
-            "Audited source documents and flagged town-printed ZIP/state discrepancies in summary notes rather than silently altering records.",
-            "Translated technical permit descriptions (Cat 6 wiring, warehouse racking, fire alarms, new Certificates of Occupancy) into 9 actionable B2B opportunities for local vendors."
-          ]
+            "Collected official OPRA permit logs across Cranbury, Hightstown, Berlin, and Jamesburg and standardized 30 commercial records.",
+            "Audited source entries and flagged town-printed ZIP/state typos instead of silently altering raw records.",
+            "Matched active projects—like warehouse racking, Cat 6 network cabling, and new storefronts—to relevant B2B vendors."
+          ],
+          sampleHtml: `
+            <div class="sample-wrap">
+              <div class="sample-label">Organized Sample Snapshot (4 of 30 Commercial Records)</div>
+              <table class="sample-table">
+                <thead>
+                  <tr>
+                    <th>Town</th>
+                    <th>Business / Site</th>
+                    <th>Approved Work</th>
+                    <th>Scale</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Cranbury</strong></td>
+                    <td>Flow X Warehouse</td>
+                    <td>Pallet racking &amp; 58 loading dock levelers</td>
+                    <td class="sample-val">$1.41M</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Cranbury</strong></td>
+                    <td>258 Prospect Plains</td>
+                    <td>Low-voltage Cat 6 computer network wiring</td>
+                    <td class="sample-val">$20.6K</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Berlin</strong></td>
+                    <td>201 Rt 73 North</td>
+                    <td>Commercial bank fit-out with drive-up ATM</td>
+                    <td class="sample-val">$250K</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Jamesburg</strong></td>
+                    <td>5 East Railroad Ave</td>
+                    <td>Office-to-retail storefront conversion</td>
+                    <td class="sample-val">CO Issued</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          `
         },
         pcbuild: {
           tag: "Custom Hardware Build",
@@ -1639,7 +1281,7 @@
           desc: "Designed and deployed a zero-dependency web application hosted on GitHub Pages.",
           bullets: [
             "Built semantic HTML5 sections, glassmorphism styling, and responsive grids.",
-            "Integrated interactive case-study tables, town filters, modal inspection dialogs, and an email contact form.",
+            "Implemented category filtering, modal inspection dialogs, scroll-spy navigation, and an integrated email contact form.",
             "Added an HTML5 Canvas particle network that reacts to cursor movement."
           ]
         }
@@ -1647,6 +1289,7 @@
 
       const modal = document.getElementById("project-modal");
       const modalClose = document.getElementById("modal-close");
+      const modalExtra = document.getElementById("modal-extra");
       let lastTriggerBtn = null;
 
       function closeModal() {
@@ -1669,6 +1312,10 @@
           const bulletList = document.getElementById("modal-bullets");
           bulletList.innerHTML = info.bullets.map((item) => `<li>${item}</li>`).join("");
 
+          if (modalExtra) {
+            modalExtra.innerHTML = info.sampleHtml || "";
+          }
+
           modal.classList.add("open");
           modal.setAttribute("aria-hidden", "false");
           modalClose.focus();
@@ -1687,7 +1334,7 @@
         });
       }
 
-      // 7. Inline AJAX Contact Form + Fallback Email Buttons -> morgrem@gmail.com
+      // 6. Inline AJAX Contact Form + Fallback Email Buttons -> morgrem@gmail.com
       const contactForm = document.getElementById("contact-form");
       const formStatus = document.getElementById("form-status");
       const submitEmailBtn = document.getElementById("submit-email-btn");
@@ -1749,7 +1396,7 @@
         });
       }
 
-      // 8. Cursor-Reactive Cyber Constellation Canvas
+      // 7. Cursor-Reactive Cyber Constellation Canvas
       const canvas = document.getElementById("network-canvas");
       if (canvas) {
         const ctx = canvas.getContext("2d");
